@@ -5,6 +5,9 @@
 // exact same bytes. The program refuses to write if the letter ever
 // grows past the competition's 700-character cap.
 
+// The letter says "say the real number out loud" instead of "confess your mistake" because naming the loss plainly is what makes it shrink, while confession language would only add shame.
+
+// Saying the number out loud is the only chart that ever goes down on purpose.
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
